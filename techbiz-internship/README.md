@@ -32,6 +32,7 @@ Beginners. You do not need any hacking experience.
 | 4 | Linux commands, files and permissions | [Steps](week-2/README.md#task-4-linux-fundamentals) | [PDF](week-2/task-4-linux-fundamentals.pdf) |
 | 5 | ping, traceroute, DNS tools, netstat, subnetting | [Steps](week-2/README.md#task-5-networking-tools-and-subnetting) | [PDF](week-2/task-5-networking-tools-and-subnetting.pdf) |
 | 6 | Setting up a target machine to practise on | [Steps](week-2/README.md#task-6-set-up-a-target-machine) | [PDF](week-2/task-6-vulnerable-lab-setup.pdf) |
+| 7 | Finding public information about a target: whois, Google dorks, theHarvester, DNS records, OSINT | [Steps](week-3/README.md#task-7-footprinting-and-osint) | [PDF](week-3/task-7-footprinting-and-osint.pdf) |
 
 I will add more tasks as I finish them.
 
@@ -51,6 +52,10 @@ These were free when I did them. If a room asks you to pay, skip it.
 | 5 | [DNS in Detail](https://tryhackme.com/room/dnsindetail) |
 | 5 | [HTTP in Detail](https://tryhackme.com/room/httpindetail) |
 | 6 | [DVWA](https://tryhackme.com/room/dvwa) |
+| 7 | [Passive Reconnaissance](https://tryhackme.com/room/passiverecon) |
+| 7 | [Google Dorking](https://tryhackme.com/room/googledorking) |
+| 7 | [OhSINT](https://tryhackme.com/room/ohsint) |
+| 7 | [Shodan.io](https://tryhackme.com/room/shodan) |
 
 The steps explain how to work through the rooms. My reports show my own results, including some answers, so try each room yourself before you open the report.
 
